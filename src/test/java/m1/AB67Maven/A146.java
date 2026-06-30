@@ -1,0 +1,52 @@
+package m1.AB67Maven;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+public class A146 {
+	public static void main(String[] args) throws InterruptedException {
+		ChromeDriver driver=new ChromeDriver();
+		driver.get("https://www.saucedemo.com/");
+		Thread.sleep(2000);
+		WebElement username=driver.findElement(By.id("user-name"));
+		username.sendKeys("standard_user");
+		Thread.sleep(2000);
+		WebElement pswd=driver.findElement(By.id("password"));
+		pswd.sendKeys("secret_sauce");
+		Thread.sleep(2000);
+		WebElement login=driver.findElement(By.id("login-button"));
+		login.click();
+		Thread.sleep(2000);
+		WebElement dropdown=driver.findElement(By.xpath("//select[@data-test='product-sort-container']"));
+		Select s1=new Select(dropdown);
+		s1.selectByIndex(3);
+		Thread.sleep(2000);
+		WebElement productadd=driver.findElement(By.id("add-to-cart-sauce-labs-bolt-t-shirt"));
+		productadd.click();
+		Thread.sleep(2000);
+		WebElement cart=driver.findElement(By.xpath("//a[@class='shopping_cart_link']"));
+		cart.click();
+		Thread.sleep(2000);
+		WebElement checkout=driver.findElement(By.id("checkout"));
+		checkout.click();
+		Thread.sleep(2000);
+		WebElement fname=driver.findElement(By.id("first-name"));
+		fname.sendKeys("Rohini");
+		Thread.sleep(2000);
+		WebElement lname=driver.findElement(By.id("last-name"));
+		lname.sendKeys("R");
+		Thread.sleep(2000);
+		WebElement code=driver.findElement(By.id("postal-code"));
+		code.sendKeys("506202");
+		Thread.sleep(2000);
+		WebElement con=driver.findElement(By.id("continue"));
+		con.click();
+		Thread.sleep(2000);
+		WebElement finish=driver.findElement(By.id("finish"));
+		finish.click();
+		Thread.sleep(4000);
+		WebElement backhome=driver.findElement(By.id("back-to-products"));
+		backhome.click();
+		Thread.sleep(2000);		
+	}
+}

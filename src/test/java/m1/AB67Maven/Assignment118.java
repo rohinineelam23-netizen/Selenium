@@ -9,13 +9,10 @@ public class Assignment118 {
 		ChromeDriver driver=new ChromeDriver();
 		driver.get("file:///C:/Users/rohin/Downloads/learningHTML1.html");
 		Thread.sleep(3000);
-		WebElement e=driver.findElement(By.xpath("/html/body/form[1]/input[1]"));
-		e.sendKeys("Rohini");
-		WebElement e1=driver.findElement(By.xpath("//input[@value=\"Girl\"]"));
-		e1.click();
-		WebElement e3=driver.findElement(By.xpath("//a[text()='Click to know about us']"));
-		e3.click();
-		
+		WebElement e1=driver.findElement(By.xpath("(//input)[4]"));
+		e1.sendKeys("Rosy");
+		Thread.sleep(3000);
+		driver.quit();
 	}
 
 }

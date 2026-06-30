@@ -1,0 +1,58 @@
+package m1.AB67Maven;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+public class A150 {
+	public static void main(String[] args) throws InterruptedException {
+		ChromeDriver driver=new ChromeDriver();
+		driver.get("https://beta.bseindia.com/register/AuditorRegisteration.aspx");
+		Thread.sleep(4000);
+		driver.manage().window().maximize();
+		WebElement Namef=driver.findElement(By.id("txtFirmName"));
+		Namef.sendKeys("Rosie@");
+		Thread.sleep(2000);
+		WebElement Address=driver.findElement(By.id("txtFirmAddress"));
+		Address.sendKeys("Kondapur");
+		Thread.sleep(2000);
+		WebElement contact=driver.findElement(By.id("txtfirmmobile"));
+		contact.sendKeys("9000000000");
+		Thread.sleep(2000);
+		WebElement email=driver.findElement(By.id("txtfirmemail"));
+		email.sendKeys("rohinineelam24@gmail.com");
+		Thread.sleep(2000);
+		WebElement pan=driver.findElement(By.id("txtfirmPAN"));
+		pan.sendKeys("ABCDE1234F");
+		Thread.sleep(2000);
+		WebElement regno=driver.findElement(By.id("txtFirmRegNo"));
+		regno.sendKeys("121");
+		WebElement pname=driver.findElement(By.id("Gridview1_txtname_0"));
+		pname.sendKeys("Neelam");
+		Thread.sleep(2000);
+		WebElement memno=driver.findElement(By.id("Gridview1_txtMembership_0"));
+		memno.sendKeys("23");
+		Thread.sleep(2000);
+		WebElement tpan=driver.findElement(By.id("Gridview1_txtPAN_0"));
+		tpan.sendKeys("ABCDE1234F");
+		Thread.sleep(2000);
+		WebElement emailid=driver.findElement(By.id("Gridview1_txtEmailid_0"));
+		emailid.sendKeys("rohinineelam24@gmail.com");
+		Thread.sleep(2000);
+		WebElement contactinfo=driver.findElement(By.id("Gridview1_txtContact_0"));
+		contactinfo.sendKeys("9000000000");
+		Thread.sleep(2000);
+		WebElement exp=driver.findElement(By.id("Gridview1_txtNoyear_0"));
+		exp.sendKeys("3");
+		Thread.sleep(2000);
+		WebElement status=driver.findElement(By.id("Gridview1_ddlpatnership_0"));
+		Select s1=new Select(status);
+		s1.selectByIndex(2);
+		Thread.sleep(2000);
+		//status.click();
+		//Thread.sleep(2000);
+		WebElement reset=driver.findElement(By.xpath("//input[@name='btnReset']"));
+		reset.click();
+		Thread.sleep(2000);
+		driver.quit();		
+	}
+}
